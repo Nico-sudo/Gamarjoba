@@ -148,8 +148,8 @@
   "role": "f",
   "provider": "piper",
   "voice": "ka_GE-natia-medium",
-  "bytes": 3888,
-  "sha256": "5326f6f8c2f7392e0e3cd9b71eb097a875926d61e560d83a5c68cdf682ece1d5"
+  "bytes": 4320,
+  "sha256": "31d2b1cf40ab5a9c71e709524ee54112c2d0141c3610ae6483c8df013222e6ec"
  },
  "280fcb9febd83a": {
   "text": "yes",
@@ -900,8 +900,8 @@
   "role": "f",
   "provider": "piper",
   "voice": "ka_GE-natia-medium",
-  "bytes": 7200,
-  "sha256": "cd5917a1a39570da391c30878a69aadad145808793302e6ca83b261d5d5a0b46"
+  "bytes": 6912,
+  "sha256": "49f3e4cfa49a4d1df12952783bc06853d9694d0b7c3b31800a8107998778c74c"
  },
  "8cc6c0e0022ab4": {
   "text": "yesterday",
@@ -1116,8 +1116,8 @@
   "role": "f",
   "provider": "piper",
   "voice": "ka_GE-natia-medium",
-  "bytes": 5184,
-  "sha256": "1d7e07f98d49fe34846770a671bd11175b5d734146786968069fb153d580e980"
+  "bytes": 5472,
+  "sha256": "7b9ceb39741739194708bde1c43757974f713059034edcfee3a4eea4871b7b60"
  },
  "6c7100fa05a655": {
   "text": "good, OK",
@@ -1141,7 +1141,7 @@
   "provider": "piper",
   "voice": "ka_GE-natia-medium",
   "bytes": 5472,
-  "sha256": "307dcc7fd098a484640bbf7179cfb7eff2596fceaf84184e3c940ea280f297c4"
+  "sha256": "5da39469e17d56c914edf0941a26042a8d99424999535b48ee7eba11d455e5bb"
  },
  "b30f5b85e0eaf7": {
   "text": "bad",
@@ -1652,8 +1652,8 @@
   "role": "f",
   "provider": "piper",
   "voice": "ka_GE-natia-medium",
-  "bytes": 8064,
-  "sha256": "0ae6adbccdd922e6f1fc9c1f57f3aa61de2baad4080e9b1ed685a42a101cc451"
+  "bytes": 8928,
+  "sha256": "904d41f50cd889ee9aa4e0cccd69e011018b666758c387269abc6cbc406783a4"
  },
  "e22e48d4199e17": {
   "text": "მაქვს",
@@ -3228,8 +3228,8 @@
   "role": "f",
   "provider": "piper",
   "voice": "ka_GE-natia-medium",
-  "bytes": 5472,
-  "sha256": "07717f0a27cfb496c5bd8bd03b4ab7ed97b1b47d4fb49cfa51229f871bdb7447"
+  "bytes": 5904,
+  "sha256": "b82c47ed17084683858dc03636865e465a19f040d1083b133bc4091fcbdcec9a"
  },
  "c435fc34ce6189": {
   "text": "late",
@@ -3596,8 +3596,8 @@
   "role": "f",
   "provider": "piper",
   "voice": "ka_GE-natia-medium",
-  "bytes": 5760,
-  "sha256": "90eb569e1733b7652fafc939a4123b500bb5ee6ce3704eb91cf6488699f3db4c"
+  "bytes": 6048,
+  "sha256": "13d078139d8a42262d2a8746ad75471135a5a79e4868d5c8a5f61fea9f81fd2b"
  },
  "67afe133482d1a": {
   "text": "I have, a person or pet",
@@ -4004,8 +4004,8 @@
   "role": "f",
   "provider": "piper",
   "voice": "ka_GE-natia-medium",
-  "bytes": 10800,
-  "sha256": "46e6c7ea296039f1a104d55a3f1a36f4fbb15eed67b3668b00e7bc5454b2bad4"
+  "bytes": 11808,
+  "sha256": "ca890b9d1983dabf9c86109087da63f74e2b4dd1c8708e1e4f016983b2e84dfa"
  },
  "470738512f950a": {
   "text": "მახსოვს",
@@ -4604,8 +4604,8 @@
   "role": "f",
   "provider": "piper",
   "voice": "ka_GE-natia-medium",
-  "bytes": 6192,
-  "sha256": "1267103d39734de1b8abd3c40a9bced0fd3dd2721f44fd3ec9e21a5054378bb0"
+  "bytes": 6048,
+  "sha256": "ecb011603fffcb58936ac09da39c89d1ee88d76c928e7b8fc6e057c0cc70cb25"
  },
  "7225c8b6e168ed": {
   "text": "egg",
@@ -4700,8 +4700,8 @@
   "role": "f",
   "provider": "piper",
   "voice": "ka_GE-natia-medium",
-  "bytes": 5904,
-  "sha256": "7fd69688935dc5ca34bd247472d5e2795ddf5c461f0fbc9d81ced31558ffc924"
+  "bytes": 6048,
+  "sha256": "37ec338eb0f7c007f58f419ab159b0a297e38554af985dfdd3029035461e0b35"
  },
  "2528c9d3805c48": {
   "text": "fresh herbs",
@@ -4756,8 +4756,8 @@
   "role": "f",
   "provider": "piper",
   "voice": "ka_GE-natia-medium",
-  "bytes": 6336,
-  "sha256": "3132d6c0a42e8e34cef0eea829f54e79a975279fe240450075f6ac9abf630230"
+  "bytes": 7056,
+  "sha256": "29840a0e453968ddb1ed502f627b2f53be3b651a06ca77895888b7861b9e234b"
  },
  "f4154d0772a462": {
   "text": "მაწონი",
@@ -5084,8 +5084,8 @@
   "role": "f",
   "provider": "piper",
   "voice": "ka_GE-natia-medium",
-  "bytes": 6480,
-  "sha256": "8a797ccf37c95bc5d3db2960912b00625092ca7dad1d8fbc300021e9181944b1"
+  "bytes": 6624,
+  "sha256": "74532fd8cd7a3c3e9a559318de1a8d66ec7f905c6bf508fa95f093a5f793a6c1"
  },
  "956f033bcff0dd": {
   "text": "I'm thirsty",
@@ -6108,8 +6108,8 @@
   "role": "f",
   "provider": "piper",
   "voice": "ka_GE-natia-medium",
-  "bytes": 3888,
-  "sha256": "2f0b88cd10c0911b30c82ae8eec3d5b7dfe9b5cc8706a6b0bd110901a70d8b25"
+  "bytes": 4320,
+  "sha256": "95bf3742fecf384a1d78b44c5f018b2a611fb7cdc0f29a449d7d2e3a5ea9ed63"
  },
  "0c2748fcc65fec": {
   "text": "mountain",
@@ -6445,7 +6445,7 @@
   "provider": "piper",
   "voice": "ka_GE-natia-medium",
   "bytes": 6336,
-  "sha256": "982cfa5dee31568ce7f47669bdfa58a047c75deb0694d2aaadf1771e747c7d14"
+  "sha256": "6df44c79e72b8ae1898150af4d8be4874b719de85dd2ede72f0607eeab845fda"
  },
  "b4dc2134fbcc6c": {
   "text": "now, everyday form",
@@ -7332,8 +7332,8 @@
   "role": "f",
   "provider": "piper",
   "voice": "ka_GE-natia-medium",
-  "bytes": 5472,
-  "sha256": "6a3fd30bb7043c1c327cbdc9c3ea5a29b451b9c43060e3238d7f0418aab4d29e"
+  "bytes": 5904,
+  "sha256": "d0563a6399639c577512e3ac716d7433a33fcb5d77cf4c61c68f97859829cc33"
  },
  "b12f5d200f11b8": {
   "text": "our",

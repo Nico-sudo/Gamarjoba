@@ -74,6 +74,8 @@ npm run audio && npm run build
 
 `audio:verify` checks that each file exists, was generated for exactly the text it is attached to, is unchanged since then, decodes, is audible, and has a plausible length.
 
+As a separate one-time check on 27 December 2026, all 755 Georgian recordings were transcribed by an independent speech recogniser (Omnilingual ASR) that was not told the language or the text. Compared by sound, the median match was 100% for sentences and 89% for short words. The weakest short words were recorded again and the clearest take was kept. Very short words such as *k'i* remain hard for a recogniser to confirm.
+
 ## Publish
 
 Every push to `main` runs `.github/workflows/pages.yml`, which tests, builds and publishes to GitHub Pages. Under **Settings > Pages**, the source must be **GitHub Actions**. Any static host with HTTPS also works: upload the contents of `dist/`.
