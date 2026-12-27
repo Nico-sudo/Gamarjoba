@@ -1,0 +1,448 @@
+# Gamarjoba curriculum.
+# One entry per line:
+#   Georgian | English meaning | register | sources | context of use | note | example = translation | example sources
+# register: n neutral, i informal, p polite
+# sources: ids from sources.mjs whose text contains this item. EMPTY means "not matched to a source yet".
+# Latin transliteration is never typed here. It is generated from the Georgian so that it is always consistent.
+# "## key | title | subtitle | category" starts a pack of 5-8 items. Packs above "=== end essential ===" are the first 100.
+
+## hello | First hello | Greet someone and answer back | greet
+გამარჯობა | hello | n | eg50,gv5,dwv | Works any time of day, with anyone. | Literally a wish for victory. | გამარჯობა, როგორ ხარ? = Hello, how are you? | eg50
+გაგიმარჯოს | hello (the reply) | i | | The classic answer when one person says gamarjoba to you. | The same word is also "cheers to you" over a glass. | გაგიმარჯოს, შემოდი! = Hello, come in! |
+როგორ ხარ? | how are you? | i | gv5,eg50,ph1 | To friends and people your age. | | აბა, როგორ ხარ? = So, how are you? |
+კარგად | well, fine | n | eg50,gv5 | Answers "how are you?". On its own at the door it also means "bye!". | | კარგად ვარ, მადლობა. = I'm fine, thanks. | dwv
+მადლობა | thank you | n | eg50,dwv,ph1 | Everywhere, all the time. | | დიდი მადლობა! = Thank you very much! | gv10,dwv
+ნახვამდის | goodbye | n | eg50,gv5,dwv | A normal goodbye to anyone. | Starts with n + kh: breathe the kh at the back of the throat. | ნახვამდის, ხვალ მოვალ. = Goodbye, I'll come tomorrow. |
+კი | yes | n | eg50,ling | The everyday yes. | Tight k' with no puff of air. | კი, მინდა. = Yes, I want to. |
+
+## polite | Yes, no, sorry | Small words that carry manners | greet
+არა | no | n | eg50,dwv,ling | Simple no. Often said with a small click of the tongue. | | არა, მადლობა. = No, thanks. |
+დიახ | yes (polite) | p | dwv,ling,gv24 | To older relatives and people you address formally. | | დიახ, რა თქმა უნდა. = Yes, of course. |
+ჰო | yeah | i | dwv,eg50 | The yes you will hear most at a family table. Also sounds like kho. | | ჰო, კარგი. = Yeah, OK. |
+ბოდიში | sorry, excuse me | n | eg50,dwv,ph1 | Bumping into someone, being late, interrupting. | | ბოდიში, ვერ გავიგე. = Sorry, I didn't understand. |
+გთხოვ | please (to a friend) | i | ph1 | Literally "I ask you". Add -t (gtkhovt) for elders. | | მითხარი, გთხოვ. = Tell me, please. |
+როგორ ბრძანდებით? | how are you? (very polite) | p | dwv,eg50 | To grandparents and anyone you want to honour. | | გამარჯობათ, როგორ ბრძანდებით? = Hello, how are you? (polite) |
+არაფრის | you're welcome | n | eg50,dwv | The answer to thank you. Literally "of nothing". | | |
+
+## intro | Who are you? | Say your name and where you're from | intro
+რა გქვია? | what's your name? | i | eg50,ph1,ling | Elders may use this with you. You say ra gkviat? back to them. | | შენ რა გქვია? = And what's your name? |
+მე მქვია ნიკოლა | my name is Nicolas | n | dwv,ling | Swap the order freely: me Nik'ola mkvia is just as natural. | The pattern "me mkvia ..." is source-matched. The name is ours. | |
+სასიამოვნოა | nice to meet you | n | dwv | Right after names are exchanged. | Literally "it is pleasant". | ძალიან სასიამოვნოა. = Very nice to meet you. |
+ფრანგი ვარ | I'm French | n | | Answers "where are you from?". | | ფრანგი ვარ, მაგრამ ამსტერდამში ვცხოვრობ. = I'm French, but I live in Amsterdam. |
+ქართული არ ვიცი | I don't know Georgian | n | eg50 | Buys you patience and a smile. | | ბოდიში, ქართული არ ვიცი. = Sorry, I don't know Georgian. |
+
+## ask | Question words | Know when a question is for you | question
+რა? | what? | n | gv23,ph1 | Often opens a question: ra ginda? | | რა გინდა? = What do you want? |
+ვინ? | who? | n | gv12 | | | ეს ვინ არის? = Who is this? | gv12
+სად? | where? | n | gv21,eg50 | | | სად ხარ? = Where are you? |
+როდის? | when? | n | | | | როდის მოდიხარ? = When are you coming? |
+რატომ? | why? | n | gv77 | | | რატომ არ მოდიხარ? = Why aren't you coming? | gv77
+როგორ? | how? | n | gv23,eg50 | | | როგორ მოგწონს? = How do you like it? |
+რამდენი? | how many? how much? | n | eg50,gv5 | | | რამდენი გინდა? = How many do you want? |
+
+## glue | Tiny glue words | The words that hold sentences together | glue
+და | and | n | gv23 | | Sounds the same as da, "sister". Context tells you which. | პური და ყველი = bread and cheese |
+მაგრამ | but | n | gv23,gv24 | Listen for what comes after: that is the real message. | In fast speech: mara. | მინდა, მაგრამ დრო არ მაქვს. = I want to, but I don't have time. |
+იმიტომ რომ | because | n | | Answers rat'om? | Books also use radgan. | იმიტომ რომ დაღლილი ვარ. = Because I'm tired. |
+ან | or (in statements) | n | gv76 | | In questions you hear tu instead. | დღეს ან ხვალ = today or tomorrow |
+თუ | or? / if | n | gv72 | "Tea or coffee?" uses tu. It also means "if". | | ჩაი გინდა თუ ყავა? = Do you want tea or coffee? |
+რომ | that | n | gv24 | Joins two ideas, like English "that". | In fast speech: ro. | ვიცი, რომ კარგია. = I know that it's good. |
+ხომ | right? isn't it? | n | gv76 | Someone is checking that you agree. | In fast speech: kho. | კარგად ხარ, ხომ? = You're well, right? |
+
+## when | Now, later, already | Place anything in time | time
+ახლა | now | n | gv24,gv74 | | You will very often hear ekhla. | ახლა სად ხარ? = Where are you now? |
+მერე | later, then | n | dwv | Also moves a story along: "and then...". | | მერე წავიდეთ. = Let's go later. |
+უკვე | already | n | gv77,gv23 | | | უკვე გვიან არის. = It's already late. | gv77
+დღეს | today | n | gv12,dwv | | | დღეს არ ვმუშაობ. = I'm not working today. | gv12
+ხვალ | tomorrow | n | gv12,gv5 | | | ხვალ მოდიხარ? = Are you coming tomorrow? |
+გუშინ | yesterday | n | gv12 | | | გუშინ სად იყავი? = Where were you yesterday? |
+ისევ | again | n | gv12 | | | ხვალ ისევ მოვალ. = I'll come again tomorrow. |
+
+## much | A little, a lot | Turn the volume up or down | glue
+ძალიან | very | n | gv23,eg50 | | Often squeezed to dzaan. | ძალიან კარგი! = Very good! |
+ბევრი | a lot, much | n | gv74 | | | ბევრი დრო მაქვს. = I have a lot of time. |
+ცოტა | a little | n | eg50,gv72 | Your best friend when someone is pouring wine. | | ცოტა მინდა. = I want a little. |
+მეტი | more | n | dwv,ph1 | | | მეტი აღარ მინდა. = I don't want any more. |
+კიდევ | more, still, another | n | gv102,gv17 | A host will say this many times. | | კიდევ გინდა? = Do you want some more? |
+ყველა | everyone, all | n | | | | ყველა აქ არის. = Everyone is here. |
+არაფერი | nothing | n | gv102 | | | არაფერი მინდა. = I don't want anything. |
+
+## react | Quick reactions | Keep up your side of the conversation | chat
+კარგი | good, OK | n | ph1 | Agreeing, or "all right then". | In fast speech: k'ai. | კარგი, წავიდეთ. = OK, let's go. |
+ცუდი | bad | n | gv77 | | | ცუდი ამინდია. = The weather is bad. |
+მართლა? | really? | n | | The easiest way to show you are listening. | | მართლა? არ ვიცოდი. = Really? I didn't know. |
+რა თქმა უნდა | of course | n | | | Treat it as one chunk. | რა თქმა უნდა, მოვალ! = Of course I'll come! |
+შეიძლება? | may I? / maybe | n | eg50,gv23 | As a question: "may I?". In a statement: "maybe". | | შეიძლება შემოვიდე? = May I come in? |
+არ ვიცი | I don't know | n | ph1,ling | | | ჯერ არ ვიცი. = I don't know yet. |
+აბა | so, well then | i | | Opens a question or urges you on. | | აბა, მოგწონს? = So, do you like it? |
+
+## family | Her family | The people you will meet first | family
+დედა | mother | n | gv4,ph2 | | In Georgian, mama is father and deda is mother. | ეს დედაა. = This is Mum. |
+მამა | father | n | gv4,ph2 | | A classic trap: mama means father. | მამა სად არის? = Where is Dad? |
+და | sister | n | gv4,ph2 | | Sounds the same as da, "and". | ეს ჩემი დაა. = This is my sister. |
+ძმა | brother | n | gv4,ph2 | | | ძმა გყავს? = Do you have a brother? |
+შეყვარებული | girlfriend, boyfriend | n | ph1 | The same word for both. | | ეს ჩემი შეყვარებულია. = This is my girlfriend. | ph1
+ოჯახი | family | n | gv4,toast | | | დიდი ოჯახი გაქვს? = Do you have a big family? |
+შვილი | child (son or daughter) | n | gv23,toast | Elders may call you shvilo, "my child". It is affectionate. | | მოდი, შვილო! = Come, my child! |
+
+## people | More people | Grandparents, uncles, friends | family
+ბებია | grandmother | n | gv4 | Called bebo at home. | | ბებიასთან მივდივარ. = I'm going to Grandma's. |
+ბაბუა | grandfather | n | gv4,ph2 | | | ბაბუა უკვე აქ არის. = Grandpa is already here. |
+ბიძა | uncle | n | gv4,ph2 | | | ეს ჩემი ბიძაა. = This is my uncle. |
+მეგობარი | friend | n | gv12,toast | | | ის ჩემი მეგობარია. = He's my friend. She's my friend. |
+ბიჭი | boy, guy | n | ph2 | | | კარგი ბიჭია. = He's a good guy. |
+გოგო | girl | n | ph2,gv66 | | | ეს გოგო ვინ არის? = Who is this girl? |
+სახლი | house, home | n | gv73 | sakhlshi is "at home" or "(to) home". | | სახლში წავიდეთ. = Let's go home. | ph1
+
+## want | Want, have, love | The most useful verbs you will ever learn | verb
+მინდა | I want | n | gv72,gv73,ph1 | Softer than English "I want". Fine at the table. | | წყალი მინდა. = I'd like water. |
+გინდა? | do you want? | i | gv72,gv73 | You will hear this a hundred times at dinner. | Polite: gindat? | ღვინო გინდა? = Do you want wine? |
+მაქვს | I have (a thing) | n | gv17,gv65 | For things. For people use mq'avs. | | დრო არ მაქვს. = I don't have time. | gv77
+გაქვს? | do you have? | i | gv21,gv65 | | | დრო გაქვს? = Do you have time? |
+მიყვარს | I love | n | eg50,gv22 | For people, places and food. | | ქართული ღვინო მიყვარს. = I love Georgian wine. |
+მომწონს | I like | n | eg50,gv23 | | | აქ ძალიან მომწონს. = I really like it here. |
+
+## follow | Following along | Rescue phrases for when you are lost | verb
+მესმის | I understand, I hear | n | gv66 | | | ცოტა მესმის. = I understand a little. |
+გესმის? | do you understand? | i | gv66 | Someone is checking whether you followed. | | ჩემი გესმის? = Do you understand me? |
+ვიცი | I know | n | ph1 | | | ეს ვიცი. = I know this. |
+იცი? | do you know? | i | | Also opens gossip: "You know what?" | | იცი, სად არის? = Do you know where it is? |
+ვერ გავიგე | I didn't catch that | n | eg50,dwv | The most useful sentence in this app. | | ბოდიში, ვერ გავიგე. = Sorry, I didn't catch that. |
+გაიმეორე | repeat (it) | i | | Add -t (gaimeoret) for elders. | | გაიმეორე, გთხოვ. = Repeat it, please. |
+ნელა | slowly | n | eg50 | | | ნელა ილაპარაკე. = Speak slowly. |
+
+## table | On the table | Food words you hear within minutes | food
+პური | bread | n | gv17,dwv | | Tight p' with no puff of air. | პური სად არის? = Where is the bread? |
+ღვინო | wine | n | gv14,eg50 | | gh is a soft gargle, like a French r. | ღვინო გინდა? = Do you want wine? |
+წყალი | water | n | eg50,dwv | | ts' and q' back to back. Go slowly at first. | ცივი წყალი მინდა. = I'd like cold water. |
+ხინკალი | khinkali (soup dumplings) | n | eg50 | Eat them by hand and leave the topknot. | | ხინკალი მიყვარს. = I love khinkali. |
+ხაჭაპური | khachapuri (cheese bread) | n | eg50 | | | ხაჭაპური გინდა? = Do you want khachapuri? |
+გემრიელია | it's delicious | n | eg50 | The compliment every cook wants. | | ძალიან გემრიელია! = It's very delicious! | eg50
+გაუმარჯოს! | cheers! here's to...! | n | eg50,toast | What everyone answers at the end of a toast. | | ოჯახს გაუმარჯოს! = To the family! |
+
+## host | Come in, sit, eat! | What a host tells you to do | request
+მოდი | come | i | ph1,eg50 | | | მოდი აქ! = Come here! |
+შემოდი | come in | i | | At the door. | | შემოდი, დაჯექი. = Come in, sit down. |
+დაჯექი | sit down | i | | | | აქ დაჯექი. = Sit here. |
+ჭამე | eat! | i | | Warm, not bossy. Food is affection. | | ჭამე, ჭამე! = Eat, eat! |
+დალიე | drink! | i | | | | ღვინო დალიე. = Drink some wine. |
+აიღე | take (it) | i | | Someone is passing you a dish. | | პური აიღე. = Take some bread. |
+მიირთვით | please eat, help yourself | p | ling | The gracious form of "eat". | | გემრიელად მიირთვით! = Enjoy your meal! | ling
+
+## place | Here and there | Say where you live | intro
+აქ | here | n | gv5,gv12 | | | აქ ვარ. = I'm here. |
+იქ | there | n | gv23,gv73 | | | იქ ვინ არის? = Who is there? |
+სად ცხოვრობ? | where do you live? | i | | One of the first questions you will get. | | ახლა სად ცხოვრობ? = Where do you live now? |
+საქართველო | Georgia | n | eg50 | Georgians never say "Georgia". | | საქართველო მიყვარს. = I love Georgia. |
+ამსტერდამში ვცხოვრობ | I live in Amsterdam | n | | -shi means "in". | | |
+
+=== end essential ===
+
+## greet2 | Morning to midnight | Greetings for the whole day | greet
+დილა მშვიდობისა | good morning | n | eg50,dwv | Literally "morning of peace". | | |
+საღამო მშვიდობისა | good evening | n | eg50,dwv | | | |
+ძილი ნებისა | sleep well | n | dwv,itk | The last thing said before bed. | | |
+გამარჯობათ | hello (polite, or to several people) | p | dwv,itk | Use this when you walk into the room. | The -t ending marks politeness or plural. | |
+კარგად იყავი | take care | i | | Warm goodbye. | | კარგად იყავი, შვილო. = Take care, my child. |
+მაპატიე | forgive me | i | | Stronger than bodishi. Polite: map'at'iet. | | მაპატიე, დამავიწყდა. = Forgive me, I forgot. |
+დიდი მადლობა | thank you very much | n | gv10,dwv | | | დიდი მადლობა ყველაფრისთვის. = Thank you very much for everything. |
+
+## intro2 | Tell me about you | Questions after the first hello | intro
+საიდან ხარ? | where are you from? | i | eg50 | | | |
+საფრანგეთიდან ვარ | I'm from France | n | | -dan means "from". | The pattern "...-dan" is source-matched. | |
+რამდენი წლის ხარ? | how old are you? | i | | A normal question here, not a rude one. | | |
+პირველად ვარ აქ | I'm here for the first time | n | gv23 | | | საქართველოში პირველად ვარ. = I'm in Georgia for the first time. |
+რას საქმიანობ? | what do you do (for work)? | i | | | | |
+სტუდენტი ვარ | I'm a student | n | gv12 | | | |
+გაიცანი | meet... (introducing someone) | i | | | | გაიცანი, ეს ლუკაა. = Meet Luka. |
+
+## num1 | One to five | Counting starts here | number
+ერთი | one | n | eg50,dwv | | | ერთი წუთი! = One minute! |
+ორი | two | n | eg50,dwv | | | ორი ძმა მყავს. = I have two brothers. |
+სამი | three | n | eg50,dwv | | | სამი საათია. = It's three o'clock. | gv10
+ოთხი | four | n | eg50,dwv | | | |
+ხუთი | five | n | eg50,dwv | | | ხუთი ხინკალი მინდა. = I'd like five khinkali. |
+
+## num2 | Six to ten | The rest of the first ten | number
+ექვსი | six | n | eg50,dwv | | | |
+შვიდი | seven | n | eg50,dwv | | | |
+რვა | eight | n | eg50,dwv | | | რვა საათზე მოდი. = Come at eight o'clock. |
+ცხრა | nine | n | eg50,dwv | | | |
+ათი | ten | n | eg50,dwv | | | ათი წუთი მაქვს. = I have ten minutes. |
+
+## clock | What time is it? | Hours, minutes and big numbers | number
+რომელი საათია? | what time is it? | n | gv10 | You will also hear ra saatia? | | |
+საათი | hour, clock | n | gv10,dwv | | | ერთ საათში მოვალ. = I'll come in an hour. |
+წუთი | minute | n | gv10,dwv | | | ხუთ წუთში მოვალ. = I'll come in five minutes. |
+ნახევარი | half | n | eg50,dwv | | | ნახევარი საათი = half an hour | eg50
+ოცი | twenty | n | dwv | Georgian counts in twenties: forty is "two twenties". | | |
+ასი | a hundred | n | dwv | | | |
+
+## days | Day and night | Parts of the day and week | time
+დილა | morning | n | dwv | dilit is "in the morning". | | დილით ყავას ვსვამ. = In the morning I drink coffee. |
+საღამო | evening | n | dwv | saghamos is "in the evening". | | საღამოს სად ხარ? = Where are you in the evening? |
+ღამე | night | n | dwv | | | |
+დღე | day | n | gv10 | | | კარგი დღეა. = It's a good day. |
+კვირა | week; Sunday | n | gv12,dwv | One word, two meanings. | | ერთი კვირით ვარ აქ. = I'm here for one week. |
+წელი | year | n | itk | | | ახალი წელი = New Year |
+შაბათი | Saturday | n | gv12,dwv | | | შაბათს მოდი. = Come on Saturday. |
+
+## often | How often? | Always, sometimes, never | time
+ყოველთვის | always | n | | | | ის ყოველთვის იგვიანებს. = He's always late. She's always late. |
+ხშირად | often | n | | | | ხშირად მოდიხარ აქ? = Do you come here often? |
+ხანდახან | sometimes | n | | | | ხანდახან ვსვამ. = I drink sometimes. |
+არასდროს | never | n | | | Also said arasodes. | აქ არასდროს ვყოფილვარ. = I've never been here. |
+მალე | soon | n | ling | | | მალე მოვალ. = I'll come soon. |
+გვიან | late | n | gv73,gv77 | | | ძალიან გვიანაა. = It's very late. |
+ადრე | early; before | n | gv74,gv24 | | | ხვალ ადრე უნდა ავდგე. = Tomorrow I have to get up early. |
+
+## family2 | The wider family | Aunts, cousins, couples | family
+ცოლი | wife | n | ph2,gv23 | Polite word for someone's spouse: meughle. | | ეს ჩემი ცოლია. = This is my wife. |
+ქმარი | husband | n | ph2,gv23 | | | მისი ქმარი სად არის? = Where is her husband? |
+ბავშვი | child, kid | n | gv22,gv14 | Any child. shvili is someone's own child. | | ბავშვებს სძინავთ. = The children are sleeping. |
+მშობლები | parents | n | ph2 | | | ჩემი მშობლები საფრანგეთში ცხოვრობენ. = My parents live in France. |
+დეიდა | aunt (mother's sister) | n | gv4,ph2 | Also used kindly for a friend's mother. | | |
+მამიდა | aunt (father's sister) | n | gv4,ph2 | | | |
+ბიძაშვილი | cousin (an uncle's child) | n | ph2 | A mother's sister's child is deidashvili. | | ლუკა ჩემი ბიძაშვილია. = Luka is my cousin. |
+
+## inlaws | In-laws and guests | Words they may use about you | family
+სიძე | son-in-law | n | ph2 | Relatives may tease a boyfriend with this one. | | ჩვენი სიძე მოვიდა! = Our son-in-law is here! |
+რძალი | daughter-in-law | n | ph2 | | | |
+სიდედრი | wife's mother | n | | | | |
+სიმამრი | wife's father | n | | | | |
+ნათესავი | relative | n | | | | ყველა ჩემი ნათესავია. = They are all my relatives. |
+სტუმარი | guest | n | | That is you. A guest is treated with great honour. | | ჩვენი სტუმარია. = He's our guest. She's our guest. |
+და-ძმა | siblings, brother and sister | n | | | | და-ძმა გყავს? = Do you have brothers or sisters? |
+
+## aboutme | They will ask you | Questions relatives really ask | question
+გყავს? | do you have (a person or pet)? | i | gv22,gv66 | For people and animals. Things use gakvs. | | შვილები გყავს? = Do you have children? |
+მყავს | I have (a person or pet) | n | gv66,ph1 | Cars too, oddly: mankana mq'avs. | | ერთი ძმა მყავს. = I have one brother. |
+რამდენი ხნით ხარ აქ? | how long are you here for? | i | gv5 | The pattern "ramdeni khnit" is source-matched. | | |
+მოგწონს საქართველო? | do you like Georgia? | i | eg50 | They will ask. Say yes. | | |
+მშობლები სად ცხოვრობენ? | where do your parents live? | n | | | | |
+როგორ გაიცანით ერთმანეთი? | how did you two meet? | n | | Have a one-line answer ready. | | |
+უნივერსიტეტში გავიცანით ერთმანეთი | we met at university | n | | Change the place to fit your story. | | |
+
+## move | Coming and going | Who is going where | verb
+მივდივარ | I'm going, I'm leaving | n | gv77 | mi- is away from here. | | სახლში მივდივარ. = I'm going home. |
+მიდიხარ? | are you going? | i | gv91 | | | სად მიდიხარ? = Where are you going? |
+მოვდივარ | I'm coming | n | gv77 | mo- is towards here. | | უკვე მოვდივარ! = I'm coming already! |
+მოდიხარ? | are you coming? | i | gv77 | | | ჩვენთან მოდიხარ? = Are you coming to our place? |
+წავიდეთ | let's go | n | ph1,gv74 | | | აბა, წავიდეთ! = Right, let's go! |
+წამოდი | come along, come with me | i | ph1 | | | წამოდი ჩემთან ერთად. = Come with me. | ph1
+მოვალ | I'll come | n | | | | ხვალ მოვალ. = I'll come tomorrow. |
+
+## speak | Say, think, remember | Verbs for conversation | verb
+ვლაპარაკობ | I speak | n | | | | ქართულად ცოტას ვლაპარაკობ. = I speak a little Georgian. |
+ლაპარაკობ? | do you speak? | i | eg50,gv91 | | | ინგლისურად ლაპარაკობ? = Do you speak English? | eg50
+რას ამბობს? | what is he saying? what is she saying? | n | | Whisper it to your girlfriend all evening. | | ბებია რას ამბობს? = What is Grandma saying? |
+მითხარი | tell me | i | | | | მითხარი, რა გინდა. = Tell me what you want. |
+ვფიქრობ | I think | n | coe | Considered opinion. | | ვფიქრობ, რომ კარგია. = I think that it's good. |
+მგონი | I think, I guess | n | | Lighter and more common in chat. | | მგონი, კი. = I think so. |
+მახსოვს | I remember | n | | | | არ მახსოვს. = I don't remember. |
+
+## doing | Everyday doing | See, eat, sleep, wait | verb
+ვხედავ | I see | n | | | | ვერ ვხედავ. = I can't see. |
+ნახე! | look! | i | | | | ნახე, რა ლამაზია! = Look how beautiful it is! |
+რას აკეთებ? | what are you doing? | i | | | | ახლა რას აკეთებ? = What are you doing now? |
+ვჭამ | I'm eating, I eat | n | gv17 | | | ხორცს არ ვჭამ. = I don't eat meat. |
+ვსვამ | I'm drinking, I drink | n | gv14 | | | მე ყავას ვსვამ. = I drink coffee. | gv14
+მძინავს | I'm asleep | n | | | | კარგად გეძინა? = Did you sleep well? |
+გელოდები | I'm waiting for you | i | | | | აქ გელოდები. = I'm waiting for you here. |
+
+## need | Need, can, must | Help and obligation | verb
+მჭირდება | I need | n | eg50 | | | შენი დახმარება მჭირდება. = I need your help. |
+შემიძლია | I can | n | | | | შემიძლია დაგეხმარო? = Can I help you? |
+შეგიძლია? | can you? | i | gv76 | | | შეგიძლია დამეხმარო? = Can you help me? | ph1
+უნდა | must, have to | n | gv74 | Also "he wants" or "she wants". Context decides. | | უნდა წავიდე. = I have to go. |
+არ მინდა | I don't want | n | gv73,dwv | | | |
+არ მაქვს | I don't have | n | gv77 | | | |
+მოიცა | wait, hold on | i | | Very common in chat. Polite: moitsadet. | | მოიცა, ერთი წუთი! = Wait, one minute! |
+
+## past | Yesterday's stories | Past forms you need to catch | verb
+ვიყავი | I was | n | gv12,gv23 | | | სახლში ვიყავი. = I was at home. |
+იყო | it was, he was, she was | n | gv12 | | | კარგი იყო. = It was good. |
+ვნახე | I saw | n | | | | გუშინ ვნახე. = I saw him yesterday. I saw her yesterday. |
+ვჭამე | I ate | n | | | | უკვე ვჭამე. = I've already eaten. |
+დავლიე | I drank | n | | | | ბევრი დავლიე. = I drank a lot. |
+მოვედი | I came, I've arrived | n | | | | უკვე მოვედი. = I'm already here. |
+მითხრა | he told me, she told me | n | | | | დედამ მითხრა. = Mum told me. |
+
+## food2 | From the kitchen | Everyday food | food
+ხორცი | meat | n | | | | ეს ხორცია? = Is this meat? |
+ყველი | cheese | n | dwv | | | ქართული ყველი მიყვარს. = I love Georgian cheese. |
+ქათამი | chicken | n | dwv | | | |
+თევზი | fish | n | gv17,dwv | | | |
+კვერცხი | egg | n | dwv | | | |
+ბოსტნეული | vegetables | n | dwv | | | |
+ხილი | fruit | n | dwv | | | ხილი გინდა? = Do you want fruit? |
+
+## food3 | A Georgian table | Dishes to recognise by name | food
+საცივი | satsivi (poultry in walnut sauce) | n | | Served cold, often at New Year. | | საცივი ძალიან მომწონს. = I really like satsivi. |
+ბადრიჯანი | aubergine | n | | Usually rolled with walnut paste. | | |
+მწვანილი | fresh herbs | n | | A plate of herbs sits on most tables. | | |
+ტყემალი | tkemali (sour plum sauce) | n | | | | ტყემალი მომეცი, რა. = Pass me the tkemali, would you. |
+აჯიკა | ajika (hot chilli paste) | n | | Taste a tiny bit first. | | ცხარეა? = Is it spicy? |
+მაწონი | matsoni (sour yoghurt) | n | | | | |
+ჩურჩხელა | churchkhela (nuts in grape candy) | n | | | | |
+
+## drink | Cups and plates | Drinks and what they come in | food
+ყავა | coffee | n | gv14,dwv | | | ყავა გინდა? = Do you want coffee? |
+ჩაი | tea | n | gv14,dwv | | | |
+ლუდი | beer | n | gv14,dwv | | | |
+წვენი | juice | n | gv14,dwv | | | |
+ჭიქა | glass, cup | n | gv21 | | | ერთი ჭიქა ღვინო = one glass of wine |
+თეფში | plate | n | gv21,gv65 | | | შენი თეფში მომეცი. = Give me your plate. |
+მარილი | salt | n | gv65,dwv | | | მარილი სად არის? = Where is the salt? |
+
+## hostsays | The host insists | Hear the offer inside the sentence | food
+გშია? | are you hungry? | i | gv58 | Source shows the plural or polite gshiat? | | |
+გწყურია? | are you thirsty? | i | | | | |
+კიდევ აიღე | take some more | i | | | | კიდევ აიღე, შვილო! = Take some more, my child! |
+ნუ გერიდება | don't be shy | i | | Said when you hesitate to take food. | | აიღე, ნუ გერიდება! = Take it, don't be shy! |
+დაგისხა? | shall I pour you some? | i | | | | ღვინო დაგისხა? = Shall I pour you some wine? |
+შეგერგოს | may it do you good | i | | A blessing on what you eat or drink. | | |
+
+## guestsays | The guest answers | Accept, refuse, praise | food
+მშია | I'm hungry | n | | | | ძალიან მშია! = I'm very hungry! |
+მწყურია | I'm thirsty | n | | | | |
+საკმარისია | that's enough | n | | Say it with your hand over the glass. | | საკმარისია, მადლობა. = That's enough, thanks. |
+აღარ მინდა | I don't want any more | n | gv102 | aghar means "no longer". | | |
+ცოტა დამისხი | pour me a little | i | | Polite: tsot'a damiskhit. | | |
+ძალიან გემრიელი იყო | it was very delicious | n | dwv | Say it to the cook as you finish. | | |
+გმადლობთ | thank you (polite) | p | | | | |
+
+## feel | How it feels | Emotions | feeling
+მიხარია | I'm glad | n | | | | მიხარია, რომ აქ ვარ. = I'm glad that I'm here. |
+ბედნიერი ვარ | I'm happy | n | | | | |
+დაღლილი ვარ | I'm tired | n | gv77 | | | ცოტა დაღლილი ვარ. = I'm a little tired. |
+მეშინია | I'm afraid | n | gv58 | | | ნუ გეშინია. = Don't be afraid. |
+მენატრები | I miss you | i | ph1 | | | ძალიან მენატრები. = I miss you a lot. |
+მაინტერესებს | I'm curious, it interests me | n | | | | ძალიან მაინტერესებს. = I'm very curious about it. |
+ვნერვიულობ | I'm nervous | n | | | | ცოტა ვნერვიულობ. = I'm a little nervous. |
+
+## think | What do you think? | Opinions | feeling
+ლამაზი | beautiful | n | | | | რა ლამაზია! = How beautiful! |
+საინტერესო | interesting | n | gv12,gv6 | | | ძალიან საინტერესოა. = It's very interesting. |
+მაგარია! | that's awesome! | i | slang | Literally "it's hard, strong". | | |
+რთული | difficult | n | | | | ქართული რთულია. = Georgian is difficult. |
+ადვილი | easy | n | | | | ადვილი არ არის. = It isn't easy. |
+მართალი ხარ | you're right | i | | | | კი, მართალი ხარ. = Yes, you're right. |
+ზუსტად | exactly | n | eg50 | | | ზუსტად არ ვიცი. = I don't know exactly. |
+
+## ask4 | Give, bring, show | Instructions at home | request
+მომეცი | give me | i | | Add ra at the end to soften it. | | პური მომეცი, რა. = Pass me the bread, would you. |
+მომიტანე | bring me | i | | | | წყალი მომიტანე, გთხოვ. = Bring me water, please. |
+დამეხმარე | help me | i | | Polite: damekhmaret. | | |
+დამელოდე | wait for me | i | | | | ორი წუთი დამელოდე. = Wait for me for two minutes. |
+გააღე | open (it) | i | | | | კარი გააღე. = Open the door. |
+დახურე | close (it) | i | | | | ფანჯარა დახურე. = Close the window. |
+მაჩვენე | show me | i | | | | მაჩვენე, სად არის. = Show me where it is. |
+
+## ask5 | Extra polite | For elders and formal moments | request
+თუ შეიძლება | please (if possible) | n | eg50,gv76,ling | The safest "please" for requests. | | წყალი, თუ შეიძლება. = Water, please. | eg50
+უკაცრავად | excuse me | p | eg50,gv10 | To get someone's attention politely. | | |
+შემობრძანდით | please come in | p | | What a host may say at the door. | | |
+დაბრძანდით | please sit down | p | gv91 | | | აქ დაბრძანდით. = Please sit here. |
+მობრძანდით | please come, welcome | p | ph1 | | | |
+ინებეთ | here you are | p | dwv | Handing you something graciously. | | |
+უფრო ნელა, თუ შეიძლება | more slowly, please | n | | | | |
+
+## world | Out in the world | University, work and getting around | travel
+უნივერსიტეტი | university | n | | | | უნივერსიტეტში ვსწავლობ. = I study at university. |
+სამსახური | job, workplace | n | gv74 | | | სამსახურში ხარ? = Are you at work? |
+თვითმფრინავი | plane | n | | | A mouthful, even for Georgians: tvit-mpri-navi. | თვითმფრინავში ვარ. = I'm on the plane. |
+აეროპორტი | airport | n | eg50 | | | აეროპორტში ვარ. = I'm at the airport. |
+მანქანა | car | n | gv65 | | | მანქანით მოვდივარ. = I'm coming by car. |
+ქალაქი | city | n | | | | თბილისი დიდი ქალაქია. = Tbilisi is a big city. |
+ქუჩა | street | n | dwv | | | |
+
+## life | Study, work, travel | Talk about your life | travel
+ვსწავლობ | I study, I'm learning | n | gv6 | | | ქართულს ვსწავლობ. = I'm learning Georgian. |
+რას სწავლობ? | what do you study? | i | gv6 | | | |
+ვმუშაობ | I work | n | gv12 | | | მე ოფისში ვმუშაობ. = I work at an office. | gv12
+სად მუშაობ? | where do you work? | i | gv91 | | | |
+ვმოგზაურობ | I travel | n | | | | ბევრს ვმოგზაურობ. = I travel a lot. |
+ჩამოვედი | I arrived (from far away) | n | | | | გუშინ ჩამოვედი. = I arrived yesterday. |
+დავრჩები | I'll stay | n | gv12 | | | ერთი კვირით დავრჩები. = I'll stay for a week. |
+
+## land | Mountains and sea | Where they want to take you | travel
+მთა | mountain | n | | | | მთაში წავიდეთ! = Let's go to the mountains! |
+ზღვა | sea | n | | | | ზღვა მიყვარს. = I love the sea. |
+ეკლესია | church | n | | | | ძველი ეკლესიაა. = It's an old church. |
+სოფელი | village | n | | Many families have a house in one. | | სოფელში მივდივართ. = We're going to the village. |
+ეზო | yard | n | | Where much of family life happens. | | ბავშვები ეზოში არიან. = The children are in the yard. |
+ბუნება | nature, scenery | n | gv23 | | | ლამაზი ბუნებაა. = The scenery is beautiful. |
+ამინდი | weather | n | gv77 | | | დღეს კარგი ამინდია. = The weather is good today. |
+
+## informal | Living-room Georgian | Expressions no textbook starts with | informal
+რავი | dunno; so-so | i | slang | From ra vitsi, "what do I know". Often just filler. | | რავი, კარგად. = Not bad, I guess. |
+კაი | good, OK (fast kargi) | i | gram | The everyday squeeze of k'argi. | | კაი, წავედი. = OK, I'm off. |
+ძაან | very (fast dzalian) | i | slang | Hear it as dzalian with the middle gone. | | ძაან კარგია! = It's really good! |
+ვაიმე! | oh no! oh my! | i | | Surprise, worry or delight. | | ვაიმე, რა ლამაზია! = Oh my, how beautiful! |
+გენაცვალე | dear, darling | i | | Pure affection, often from older people. | | მოდი, გენაცვალე. = Come, dear. |
+ყოჩაღ! | well done! | n | | You will earn this with your first sentence. | | ყოჩაღ, კარგად ლაპარაკობ! = Well done, you speak well! |
+არაუშავს | it's OK, never mind | n | | | | არაუშავს, ხვალ მოდი. = Never mind, come tomorrow. |
+
+## fast | Fast speech | How real sentences shrink | informal
+ეხლა | now (everyday form) | i | dwv,gram | The same as akhla, and very common in speech. | | ეხლა მოვდივარ. = I'm coming now. |
+მარა | but (fast magram) | i | gram | | | მინდა, მარა ვერ მოვალ. = I want to, but I can't come. |
+რო | that (fast rom) | i | gram | | | ვიცი, რო აქ ხარ. = I know that you're here. |
+არი | is (fast aris) | i | gram | You may also just hear -a: ak aris becomes akaa. | | სად არი? = Where is it? |
+რაღაც | something | n | gv5,gv72 | | | რაღაც მინდა გითხრა. = I want to tell you something. |
+რა ხდება? | what's going on? what's up? | i | | | | |
+რა იყო? | what is it? what's wrong? | i | | Literally "what was it?". | | რა იყო, რა მოხდა? = What is it, what happened? |
+
+## humour | Just kidding | Follow the jokes | informal
+ვხუმრობ | I'm joking | n | | | | ვხუმრობ, ვხუმრობ! = I'm joking, I'm joking! |
+ხუმრობ? | are you joking? | i | | | | |
+სასაცილოა | it's funny | n | | | | ძალიან სასაცილოა. = It's very funny. |
+არ მჯერა | I don't believe it | n | | | | |
+გიჟი ხარ? | are you crazy? | i | | Friendly teasing between people who are close. | | |
+კაი რა! | oh come on! | i | | Mock protest. | | კაი რა, ხუმრობ? = Come on, are you joking? |
+მოკლედ | in short, anyway | n | | Someone is getting to the point. | | მოკლედ, არ მოვიდა. = In short, he didn't come. |
+
+## fillers | Thinking out loud | Words people say between words | chat
+ანუ | I mean, in other words | n | | | | ანუ, არ გინდა? = So you don't want to? |
+ალბათ | probably | n | ling | | | ალბათ ხვალ მოვა. = He'll probably come tomorrow. |
+ესე იგი | so, that means | n | | | | ესე იგი, მოდიხარ? = So that means you're coming? |
+სხვათა შორის | by the way | n | | | | |
+აი | here, look | n | gv22 | Handing or pointing something out. | | აი, ჩემი სახლი. = Here is my house. |
+მაშინ | then, in that case | n | | | | კარგი, მაშინ წავიდეთ. = OK, then let's go. |
+საერთოდ | in general; at all | n | gv24 | | | საერთოდ არ მინდა. = I don't want it at all. |
+
+## toast1 | Raise your glass | The words of a supra | toast
+სადღეგრძელო | a toast (the speech) | n | toast | | dgh-grdz is hard. Say sa-dghe-grdze-lo slowly. | ეს ლამაზი სადღეგრძელო იყო. = That was a beautiful toast. |
+თამადა | tamada (toastmaster) | n | mad | Leads the toasts. Wait for the tamada before drinking wine. | | დღეს თამადა ვინ არის? = Who is the tamada today? |
+გაგვიმარჯოს! | cheers to us! | n | toast,ph1 | | | |
+ოჯახს გაუმარჯოს! | to the family! | n | toast | -s marks who you are toasting. | | |
+საქართველოს გაუმარჯოს! | to Georgia! | n | | | | |
+მშვიდობა | peace | n | | Often the subject of the first toast. | | მშვიდობას გაუმარჯოს! = To peace! |
+ჯანმრთელობა | health | n | toast | | | |
+
+## toast2 | Love and friendship | Your turn to speak | toast
+სიყვარული | love | n | toast | | | სიყვარულს გაუმარჯოს! = To love! |
+მეგობრობა | friendship | n | | | | მეგობრობას გაუმარჯოს! = To friendship! |
+ბოლომდე! | to the bottom! | n | | Drink it all. A sip and a smile are fine too. | | |
+ალავერდი | alaverdi (passing the toast on) | n | mad | If it is passed to you, add a few words. | | ალავერდი შენთან! = Over to you! |
+სუფრა | table, feast | n | gv21 | The laid table, and the feast itself. | | რა ლამაზი სუფრაა! = What a beautiful table! |
+მშობლებს გაუმარჯოს! | to the parents! | n | | | | |
+ბედნიერება | happiness | n | | | | |
+
+## wishes | Good wishes | Congratulate and say farewell | greet
+გილოცავ! | congratulations! | i | eg50,ling | Polite: gilotsavt! | | |
+დაბადების დღე | birthday | n | eg50,itk | | | დაბადების დღეს გილოცავ! = Happy birthday! | itk
+წარმატებები! | good luck! | n | itk | | | |
+კეთილი იყოს თქვენი მობრძანება | welcome (formal) | p | | You will also see it on signs. | | |
+ბედნიერი მგზავრობა! | have a good trip! | n | | | | |
+მალე შევხვდებით | we'll meet soon | n | ph1 | The verb is source-matched in "see you later". | | |
+
+## ours | Mine, yours, ours | Who belongs with whom | family
+ჩემი | my | n | gv22,gv23 | | | ეს ჩემია. = This is mine. |
+შენი | your (informal) | i | | | | ეს შენია? = Is this yours? |
+ჩვენი | our | n | | | | ეს ჩვენი სახლია. = This is our house. |
+მისი | his, her | n | gv66 | Georgian has no he or she. | | მისი და აქ არის. = His sister is here. Her sister is here. |
+ერთად | together | n | ph1 | | | ერთად წავიდეთ. = Let's go together. |
+ჩვენთან | at our place, with us | n | gv23 | An invitation is coming. | | ხვალ ჩვენთან მოდი. = Come to our place tomorrow. |
+კაცი | man | n | gv4 | | | კარგი კაცია. = He's a good man. |
+ქალი | woman | n | gv4 | | | ის ქალი ვინ არის? = Who is that woman? |

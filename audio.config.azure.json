@@ -1,0 +1,5 @@
+{
+  "f": { "provider": "azure", "voice": "ka-GE-EkaNeural" },
+  "m": { "provider": "azure", "voice": "ka-GE-GiorgiNeural" },
+  "en": { "provider": "azure", "voice": "en-GB-SoniaNeural" }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "gamarjoba",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline Georgian listening practice",
+  "scripts": {
+    "check": "node scripts/check-curriculum.mjs",
+    "audio": "node scripts/generate-audio.mjs",
+    "audio:verify": "node scripts/verify-audio.mjs",
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test": "node --test tests/unit.test.mjs",
+    "test:e2e": "node tests/e2e.mjs"
+  },
+  "engines": { "node": ">=22" }
+}

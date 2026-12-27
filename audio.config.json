@@ -1,0 +1,6 @@
+{
+  "//": "Which engine speaks each role. f = woman, m = man, en = English meanings in hands-free mode. Providers: azure, piper.",
+  "f": { "provider": "piper", "voice": "ka_GE-natia-medium" },
+  "m": { "provider": "piper", "voice": "ka_GE-natia-medium" },
+  "en": { "provider": "piper", "voice": "en_GB-alba-medium" }
+}
